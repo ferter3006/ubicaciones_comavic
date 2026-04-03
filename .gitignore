@@ -1,0 +1,44 @@
+# Go build artifacts
+/bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Output of the go coverage tool, specifically when used with LiteIDE
+*.cov
+
+# Dependency directories (remove the comment below if you use Go modules)
+# vendor/
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Application data
+*.db
+*.sqlite
+*.sqlite3
+
+# Protobuf generated files (if you generate .pb.go files outside version control)
+*.pb.go
+
+# Personal settings
+.env
+.env.*
+
+# Ignore pb_data output if it contains generated or runtime data
+pb_data/
